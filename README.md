@@ -16,11 +16,20 @@ A free Windows program. Captures an area, a window, the whole screen and a long 
 
 ## Download
 
-**Version 2.0.** [LongScissors-2.0.exe](https://github.com/drugoj00/long-scissors/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/long-scissors/releases)
+**Version 3.0.** [LongScissors-3.0.exe](https://github.com/drugoj00/long-scissors/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/long-scissors/releases)
 
-SHA-256: `b8097bee020ab5183ac1d307c17e77376dd0fc895d50f2b75f2b4f4cddd02b4f`
+SHA-256: `9cbe32ee0f42a494882445d8c4c29e15cc23a2c863924214334257e9401c8423`
 
-## What's new in 2.0
+## What's new in 3.0
+
+- Custom language: translate the interface into any language, including automatic translation
+- The translation can be exported to a file and imported back
+- The editor window resizes freely, its size and position are remembered
+- The mouse wheel zooms around the cursor, Shift+wheel scrolls
+- The “Hand” tool and the middle mouse button move the picture
+- A “Fit window” button
+
+## What was new in 2.0
 
 - The installer is smaller
 - Long screenshot: more reliable scrolling in browsers (Opera, Chrome, Edge): an area with tabs, the address bar and a side panel is stitched correctly, the wheel, arrow keys and PageDown are chosen automatically, and if the page does not scroll the program says so
@@ -60,7 +69,7 @@ SHA-256: `b8097bee020ab5183ac1d307c17e77376dd0fc895d50f2b75f2b4f4cddd02b4f`
 ### Everything else
 
 - Tray icon, autostart without a window, a single running copy.
-- Russian, Ukrainian, English; light and dark theme.
+- Russian, Ukrainian, English and a custom language (the interface can be translated into any language); light and dark theme.
 
 ## Screenshots
 
@@ -88,7 +97,7 @@ Windows 10 or 11 (64-bit). Administrator rights are optional. Copying text uses 
 
 ## Quick start
 
-1. Download LongScissors-2.0.exe and run it; Windows asks for permission (if declined, the program goes into your user folder).
+1. Download LongScissors-3.0.exe and run it; Windows asks for permission (if declined, the program goes into your user folder).
 2. The program lives in the tray by the clock: click the icon to select an area at once; right click for all modes, format, language, theme.
 3. Ctrl+Shift+S opens the panel with settings: what to capture, timer, format, folder.
 4. The shot opens in the editor: draw, copy, save.
